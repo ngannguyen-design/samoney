@@ -1,0 +1,161 @@
+.container {
+	display: flex;
+	padding-left: 69px;
+	padding-right: 34px;
+	
+	text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	margin-top: 80px;
+}
+
+.container form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.container form > span:first-child {
+	font-weight: 700;
+	font-size: 56px;
+	line-height: 76px;
+	color: #2F2E41;
+	margin-bottom:68px;
+}
+
+.container form > input {
+	/* Rectangle 49 */
+
+	border: 1px solid #000000;
+	border-radius: 9px;
+	width: 591px;
+	height: 61px;
+	font-size: 20px;
+	line-height: 30px;
+	padding-left: 6px;
+	font-family: 'Nunito sans';
+}
+
+.container .passwordLabel {
+	align-self: flex-start;
+	margin-top: 33px;
+	margin-bottom: 7px;
+	font-size: 22px;
+	line-height: 30px;
+	text-shadow: none;
+	color: #000000;
+	/* background-color: red; */
+
+}
+
+.container form > div {
+	align-self: flex-start;
+	margin-top: 19px;
+	display: flex;
+}
+
+.container form > div input[type="checkbox"] {
+	width: 23px;
+	height: 23px;
+	margin-right: 13px;
+}
+
+.container form > div > span {
+	text-shadow: none;
+	font-weight: 400;
+	font-size: 19px;
+	line-height: 26px;
+	letter-spacing: 0.02em;
+	color: #3A5A40;
+	align-self: center;
+}
+
+
+.container form > label:last-child {
+	font-family: 'Nunito sans';
+	font-weight: 200;
+	font-size: 19px;
+	line-height: 26px;
+	color: #000000;
+	text-shadow: none;
+	/* transform: translateX(-50%); */
+
+}
+
+
+.loginButton {
+	/* Rectangle 48 */
+
+	width: 591px;
+	height: 67px;
+	background: #8CA88E;
+	border-radius: 9px;
+/* Login */
+	font-style: normal;
+	font-weight: 600;
+	font-size: 31px;
+	line-height: 42px;
+	color: #FFFFFF;
+	border: none;
+	margin-top: 31px;
+
+}
+
+.someText {
+	text-shadow: none;
+	transform: translate(-11%);
+}
+
+.forgotText {
+	/* Forgot Password? */
+
+
+	font-style: normal;
+	font-weight: 700;
+	font-size: 22px;
+	line-height: 30px;
+	/* identical to box height */
+
+	color: #3A5A40;
+	text-shadow: none;
+	margin-top: 28px;
+
+
+}
+
+.divider {
+	border: 1px solid black;
+	width: 418px;
+	margin-top: 28px;
+}
+
+
+.dontHave {
+	margin-top: 19px;
+	text-shadow: none;
+	font-size: 22px;
+	line-height: 30px;
+}
+
+.dontHave a {
+	/* Don’t have an account? Sign up */
+
+
+	font-style: normal;
+	font-weight: 700;
+	font-size: 22px;
+	line-height: 30px;
+	/* identical to box height */
+
+	color: #3A5A40;
+
+
+}
+
+
+.error {
+	padding: 10px;
+	background: #ffefef;
+	border: 1px solid #e7195a;
+	color: #e7195a;
+	border-radius: 4px;
+	margin: 20px 0;
+}

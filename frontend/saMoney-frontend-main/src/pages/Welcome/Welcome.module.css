@@ -1,0 +1,448 @@
+.container {
+	position: relative;
+	text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+
+.subContainer {
+	width: 100vw;
+	/* margin: 100px 0; */
+	/* margin-top: 100px; */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* welcome sec */
+
+
+.welcomeSec {
+	display: flex;
+	padding-left: 90px;
+	margin-top: 175px;
+}
+
+.welcomeSec .textSec {
+	display: flex;
+	flex-direction: column;
+}
+
+.welcomeSec img {
+	/* background-color: aqua; */
+	transform: translateY(-11%);
+	justify-self: flex-end;
+}
+
+.welcomeSec .textSec span:first-child {
+	font-size: 50px;
+	font-weight: bold;
+	color: #3c4e52;
+	line-height: 70px;
+}
+
+.welcomeSec .textSec .subText {
+	font-size: 20px;
+	font-weight: lighter;
+	width: 540px;
+	margin-top: 20px; 
+	font-family: 'Nunito sans';
+	letter-spacing: 0.24px;
+	text-shadow: none;
+}
+
+.welcomeSec .textSec span:first-child span {
+	color: #8fa691;
+}
+
+
+.welcomeSec .textSec div {
+	margin-top: 35px;
+}
+
+.welcomeSec .textSec button {
+	width: 140px;
+	height: 50px;
+	border: none;
+	border-radius: 10px;
+	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.6));
+	font-family: 'Nunito sans';
+	font-size: 19px;
+	cursor: pointer;
+	background-color: white;
+}
+
+.welcomeSec .textSec button:first-child {
+	background-color: #3B4E51;
+	color: white;
+}
+
+.welcomeSec .textSec button:last-child {
+	border: 1px solid black;
+	margin-left: 35px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* discover sec */
+
+.discoverSec {
+	display: flex;
+	justify-content: flex-end;
+	align-content: flex-end;
+	/* margin-top: 200px; */
+	padding-left: 40px;
+	padding-right: 50px;
+	position: relative;
+	margin-top: 250px;
+	/* background-color: aqua; */
+}
+
+.discoverSec .textSec {
+	/* margin-right: 0; */
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	/* position: absolute; */
+	/* background-color: red; */
+	width: 80%;
+}
+
+.sittingGirl {
+	left: -5px;
+	position: absolute;
+	top: -20%;
+	left: 20px;
+	
+}
+
+.discoverSec .textSec img {
+	width: 18%;
+	height: 18%;
+	transform: translateX(28%);
+}
+
+.discoverSec .textSec .mainText {
+	font-size: 55px;
+	font-weight: bold;
+	text-align: right;
+	color: #3B4E51;
+	line-height: 73px;
+}
+
+.discoverSec .textSec .mainText span {
+	color: #8CA88E;
+}
+
+
+.discoverSec .textSec .subText {
+	font-family: 'Nunito sans';
+	font-weight: lighter;
+	font-size: 29px;
+	width: 70%;
+	align-self: flex-end;
+	/* background-color: aliceblue; */
+	transform: translateX(3.5%);
+	margin-top: 15px;
+	text-shadow: none;
+}
+
+.discoverSec .textSec .subText span {
+	color: #8CA88E;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* keys sec */
+.keysSec {
+	padding: 0 90px;
+	display: flex;
+	flex-direction: row;
+	text-shadow: none;
+	justify-content: space-between;
+	margin-top: 200px;
+}
+
+
+.keysSec div {
+	display: flex;
+	flex-direction: column;
+}
+
+.keysSec .icon {
+	font-size: 30px;
+}
+
+.keysSec .mainText {
+	font-size: 32px;
+	font-weight: bold;
+}
+
+.keysSec .subText {
+	font-size: 19px;
+	font-family: 'Nunito sans';
+	font-weight: 200;
+	width: 320px;
+}
+
+.keysSec div:nth-child(1) .icon,
+.keysSec div:nth-child(1) .mainText {
+	color: #3b4e52;
+}
+
+.keysSec div:nth-child(2) .icon,
+.keysSec div:nth-child(2) .mainText {
+	color: #60756e;
+}
+.keysSec div:nth-child(3) .icon,
+.keysSec div:nth-child(3) .mainText {
+	color: #395a3f;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* start section  */
+.startSec {
+	display: flex;
+	flex-direction: column;
+}
+
+.startSec .mainText {
+	/* background-color: red; */
+	text-align: center;
+	font-size: 55px;
+	font-weight: bold;
+}
+
+.startSec .mainText span {
+	color: #8ea791;
+}
+
+.startSec .subSec {
+	display: flex;
+	padding: 0 46px;
+}
+
+.startSec .subSec .textBtnSec {
+	/* flex: 1; */
+	font-size: 32px;
+	font-family: 'Nunito sans';
+	font-weight: 200;
+	display: flex;
+	text-shadow: none;
+	flex-direction: column;
+	margin-top: 20px;
+}
+
+.startSec .subSec div span {
+	/* background-color: aqua; */
+	text-align: center;
+}
+
+.startSec .btnSec {
+	display: flex;
+	/* background-color: saddlebrown; */
+	flex-direction: row;
+	justify-content: center;
+	margin-top: 15px;
+	gap: 25px;
+}
+
+.startSec .btnSec button {
+	width: 115px;
+	height: 45px;
+	border-radius: 10px;
+	font-size: 16px;
+	border: none;
+}
+
+.startSec .btnSec button:first-child {
+	background-color: #8CA88E;
+	color: #fff;
+}
+
+.startSec .btnSec button:last-child {
+	background-color: #fff;
+	color: #000;
+	border: 1px solid black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* connect sec */
+.connectSec {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	/* justify-content: center; */
+}
+
+.connectSec span:nth-child(1) {
+	font-size: 26px;
+	text-shadow: none;
+}
+
+.connectSec span:nth-child(2) {
+	font-size: 55px;
+	font-weight: bold;
+}
+
+.connectSec span:nth-child(3) {
+	text-shadow: none;
+	font-size: 26px;
+	font-family: 'Nunito sans';
+	font-weight: 200;
+}
+
+.connectSec form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 65px;
+}
+
+
+.connectSec form input,
+.connectSec form textarea {
+	width: 800px;
+	height: 55px;
+	border-radius: 27.5px;
+	padding: 20px;
+	border: 0.5px solid black;
+	font-size: 20px;
+	font-family: 'Nunito sans';
+	font-weight: 200;
+}
+
+.connectSec form textarea {
+	height: 275px;
+	resize: none;
+}
+
+.connectSec form input:nth-child(3) {
+	height: 275px;
+}
+
+.connectSec form .terms {
+	display: flex;
+	/* background-color: red; */
+	align-self: flex-start;
+	margin-left: 5px;
+	margin-top: 21px;
+}
+
+.connectSec form .checkbox {
+	border-radius: 4px;
+	width: 23px;
+	height: 23px;
+	justify-self: flex-start;
+	border: 1px solid black;
+}
+
+.terms label {
+	margin-left: 16px;
+	font-size: 16px;
+	line-height: 30px;
+	height: 30px;
+	text-shadow: none;
+	/* transform: translateY(50%); */
+	/* background-color: red; */
+}
+
+.connectSec form button {
+	width: 115px;
+	height: 46px;
+	border-radius: 10px;
+	background-color: #3B4E51;
+	font-size: 16px;
+	border: none;
+	cursor: pointer;
+	color: #fff
+}

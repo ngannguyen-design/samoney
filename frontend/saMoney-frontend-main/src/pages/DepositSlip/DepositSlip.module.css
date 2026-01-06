@@ -1,0 +1,465 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.mainPic {
+    z-index: 1;
+    position: absolute;
+    width: 1155px;
+    height: 635px;
+    left: 143px;
+    top: 104px;
+}
+
+
+.shapeOpacity {
+    z-index: 2;
+    width: 1440px;
+    height: 741px;
+    left: 0px;
+    top: 64px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, #FFFFFF 100%);
+    position: absolute;
+}
+
+.textMain {
+    position: absolute;
+    width: 807px;
+    height: 114px;
+    left: 317px;
+    top: 611px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 114px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #3B4E51;
+    z-index: 3;
+}
+
+.shapeBackGround {
+    width: 1440px;
+    height: 1500px;
+    color: rgb(255, 255, 255);
+    top: 600px;
+    left: 0px;
+    position:relative;
+    z-index: 1;
+}
+
+.labelCusID {
+    width: 286px;
+    left: 331px;
+    top: 755px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.labelCusName {
+    left:331px;
+    top: 892px;
+    width: 321px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.labelAddress {
+    left:331px;
+    top: 1029px;
+    width: 103px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.labelEmpID {
+    left:836px;
+    top: 892px;
+    width: 321px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.txbCusID {
+    box-sizing: border-box;
+    position: absolute;
+    width: 807px;
+    height: 73px;
+    left: 317px;
+    top: 789px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    padding: 0 20px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+}
+
+.txbCusName {
+    box-sizing: border-box;
+    position: absolute;
+    width: 445px;
+    height: 73px;
+    left: 317px;
+    top: 926px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    padding: 0 20px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+}
+
+.txbEmpID {
+    box-sizing: border-box;
+    position: absolute;
+    width: 304px;
+    height: 73px;
+    left: 820px;
+    top: 926px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    padding: 0 20px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+}
+
+.txbAddress {
+    box-sizing: border-box;
+    position: absolute;
+    width: 807px;
+    height: 73px;
+    left: 317px;
+    top: 1063px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    padding: 0 20px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+}
+
+::placeholder {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 27px;
+    display: flex; 
+    text-align: left;
+    letter-spacing: 0.22em;
+    color: #000000;
+}
+
+.labelSelectType {
+    left:331px;
+    top: 1166px;
+    width: 219px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.selectType {
+    z-index: 4;
+    box-sizing: border-box;
+    position: absolute;
+    width: 352px;
+    height: 73px;
+    left: 317px;
+    top: 1200px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    background-position: right .7em top 50%, 0 0;
+    padding: 0 20px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+}
+
+.labelDayCreate {
+    left:787px;
+    top: 1166px;
+    width: 219px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.selectDateCreate {
+    box-sizing: border-box;
+    position: absolute;
+    width: 352px;
+    height: 73px;
+    left: 772px;
+    top: 1200px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+    padding: 0 20px;
+}
+
+.labelInterest {
+    left:331px;
+    top: 1303px;
+    width: 241px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.txbInterest {
+    box-sizing: border-box;
+    position: absolute;
+    width: 352px;
+    height: 73px;
+    left: 317px;
+    top: 1337px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+    padding: 0 20px;
+}
+
+.labelMaturity {
+    left: 781px;
+    top: 1303px;
+    width: 241px;
+    position: absolute;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.selectMaturityDate {
+    box-sizing: border-box;
+    position: absolute;
+    width: 352px;
+    height: 73px;
+    left: 772px;
+    top: 1337px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+    padding: 0 20px;
+}
+
+.labelDeposit {
+    position: absolute;
+    width: 113px;
+    height: 27px;
+    left: 331px;
+    top: 1440px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 27px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.txbDeposit {
+    box-sizing: border-box;
+    position: absolute;
+    width: 455px;
+    height: 73px;
+    left: 317px;
+    top: 1474px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+    padding: 0 20px;
+    z-index: 4;
+}
+
+.labelUnit {
+    position: absolute;
+    width: 53px;
+    height: 27px;
+    left: 828px;
+    top: 1440px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 27px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.22em;
+    color: #000000;
+    z-index: 4;
+}
+
+.txbUnit {
+    box-sizing: border-box;
+    position: absolute;
+    width: 313px;
+    height: 73px;
+    left: 811px;
+    top: 1474px;
+    border: 1px solid #000000;
+    border-radius: 12.5px;
+    z-index: 4;
+    font-family: 'Open Sans';
+    font-size: 20px;
+    font-style: normal;
+    letter-spacing: 0.05em;
+    padding: 0 20px;
+}
+
+.labelNote {
+    position: absolute;
+    width: 900px;
+    height: 23px;
+    left: 331px;
+    top: 1558px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 23px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.04em;
+    color: #DE3F3F;
+    z-index: 4;
+}
+
+.btnCreate {
+    position: absolute;
+    width: 213px;
+    height: 73px;
+    left: 912px;
+    top: 1594px;
+    background: #5B786F;
+    border-radius: 12.5px;
+    z-index: 4;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 33px;
+    line-height: 45px;
+    color: #FFFFFF;
+    border: none;
+}
+
+.btnCreate:enabled:hover {
+    background: #475d56;
+}
+
+.btnCreate:disabled {
+    opacity: 0.4;
+    
+}

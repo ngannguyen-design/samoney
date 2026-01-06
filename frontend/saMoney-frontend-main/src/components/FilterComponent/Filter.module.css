@@ -1,0 +1,26 @@
+.filtext
+{
+
+position: relative;
+width: 634px;
+height: 70px;
+margin: auto;
+
+top: 0;
+
+font-family: 'Open Sans';
+font-style: normal;
+font-weight: 300;
+font-size: 22px;
+/* line-height: 30px; */
+display: flex;
+align-items: center;
+text-align: center;
+/* letter-spacing: 0.31em; */
+
+color: #000000;
+}
+
+fieldset {
+    border-radius: 50px;
+  }

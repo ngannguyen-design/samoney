@@ -1,0 +1,415 @@
+.container {
+	width: 100%;
+	
+	text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	/* background-color: red; */
+}
+
+.container .subContainer:nth-child(1) {
+	display: flex;
+	flex-direction: column;
+	/* background-color: aqua; */
+	align-items: center;
+	margin-top: 100px
+}
+
+.container .subContainer:nth-child(1) img {
+	width: 60%;
+	height: 60%;
+}
+
+.container .subContainer:nth-child(1) > p {
+	/* Welcome to saMoney */
+
+	font-weight: 700;
+	font-size: 56px;
+	line-height: 76px;
+
+	color: #2F2E41;
+
+}
+
+.container .navContainer {
+	display: flex;
+	/* justify-content: space-between; */
+	column-gap: 70px;
+}
+
+.container .subContainer:nth-child(1) a {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	/* background-color: aliceblue; */
+	/* margin: 0 60px */
+}
+
+.container .subContainer:nth-child(1) .navContainer a > span {
+	width: 90px;
+	height: 90px;
+	border-radius: 50%;
+	font-size: 45px;
+	line-height: 110px;
+	text-align: center;
+	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+
+.container .navContainer a:nth-child(1) > span {
+	background-color: #CCD2C6;
+}
+
+.container .navContainer a:nth-child(2) > span {
+	background-color: #8CA88E;
+}
+
+.container .navContainer a:nth-child(3) > span {
+	background-color: #5B786F;
+}
+
+.container .navContainer a:nth-child(4) > span {
+	background-color: #3B4E51;
+}
+
+.container .navContainer a:nth-child(5) > span {
+	background-color: #323E45;
+}
+
+.icon {
+	color: white
+}
+
+.container .subContainer:nth-child(1) .navContainer a > p {
+	/* Look up customer list */
+	font-weight: 600;
+	font-size: 28px;
+	line-height: 38px;
+	text-align: center;
+	color: #000000;
+	text-shadow: none;
+
+
+}
+
+
+
+.container .subContainer:nth-child(2) {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	position: relative;
+	padding-right: 124px;
+	margin-top: 80px;
+
+}
+
+.container .subContainer:nth-child(2) img {
+	position: absolute;
+}
+
+.container .subContainer:nth-child(2) div:nth-child(1) {
+	/* Take control of transaction information */
+	font-weight: 700;
+	font-size: 75px;
+	line-height: 102px;
+	text-align: center;
+	color: #5B786F;
+	margin-top: 61px;
+}
+
+.container .subContainer:nth-child(2) div:nth-child(2) {
+
+	/* Search, track and control customer’s savings book situation */
+
+	font-weight: 300;
+	font-size: 31px;
+	line-height: 42px;
+	text-align: right;
+	margin-top: 92px;
+	text-shadow: none;
+}
+
+.container .subContainer:nth-child(2) > button {
+	/* Rectangle 55 */
+	width: 182px;
+	height: 71px;
+	background: #8CA88E;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	border-radius: 9px;
+	/* Search */
+	margin-top: 65px;
+	font-style: normal;
+	font-weight: 700;
+	font-size: 28px;
+	line-height: 38px;
+
+	color: #FFFFFF;
+	border: none;
+
+
+}
+
+.container .subContainer:nth-child(2) img[alt="looking man"] {
+	/* undraw_data_reports_706v 1 */
+	left: 97px;
+	top: 291px;
+
+}
+
+.container .subContainer:nth-child(2) img[alt="sitting girl"] {
+	/* undraw_location_search_re_ttoj 1 */
+	left: 569px;
+	top: 434px;
+
+}
+
+
+
+
+
+
+
+.subContainer:nth-child(3) {
+	position: relative;
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 200px;
+}
+
+
+.textContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-right: 126px;
+	transform: translateX(30px);
+}
+
+.subContainer:nth-child(3) > img {
+	/* undraw_dropdown_menu_re_jqqs 1 */
+
+	position: absolute;
+	left: 80px;
+	top: 54px;
+}
+
+.bigTitle {
+	/* Economical type list */
+	text-align: center;
+	font-style: normal;
+	font-weight: 700;
+	font-size: 75px;
+	line-height: 102px;
+	color: #5B786F;
+	margin-top: 100px;
+
+}
+
+.smallTitle {
+	/* Search, track and control economical type list */
+	font-style: normal;
+	font-weight: 300;
+	font-size: 31px;
+	line-height: 42px;
+	color: #000000;
+	text-align: center;
+	text-shadow: none;
+	margin-top: 37px;
+}
+
+
+.subContainer:nth-child(3) button {
+	margin-top: 54px;
+	width: 182px;
+	height: 71px;
+	background: #8CA88E;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	border-radius: 9px;
+	/* Search */
+	font-style: normal;
+	font-weight: 700;
+	font-size: 28px;
+	line-height: 38px;
+
+	color: #FFFFFF;
+	border: none;
+}
+
+
+.subContainer:nth-child(4) {
+	display: flex;
+	margin-top: 150px
+}
+
+.subContainer:nth-child(4) > img {
+	width: 50%;
+	height: 50%;
+}
+
+.subContainer:nth-child(4) .textContainer {
+	display: flex;
+	flex: 1;
+	justify-content: center;
+	padding-left: 40px;
+}
+
+
+.bigRestStyle {
+	color: #3A5A40;
+}
+
+.subContainer:nth-child(4) .textContainer button {
+	margin-top: 54px;
+	width: 182px;
+	height: 71px;
+	background: #8CA88E;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	border-radius: 9px;
+	/* Search */
+	font-style: normal;
+	font-weight: 700;
+	font-size: 28px;
+	line-height: 38px;
+
+	color: #FFFFFF;
+	border: none;
+}
+
+
+
+
+.subContainer:nth-child(5) {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 180px;
+}
+
+.subContainer:nth-child(5) .bigText {
+	/* Prepare monthly reports */
+
+	font-style: normal;
+	font-weight: 700;
+	font-size: 65px;
+	line-height: 89px;
+	/* identical to box height */
+
+
+	color: #3A5A40;
+
+	text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	margin-top: 16px;
+
+}
+
+
+
+.subContainer:nth-child(5) .smallText {
+	/* Create statistics on monthly savings book situation */
+	font-style: normal;
+	font-weight: 300;
+	font-size: 31px;
+	line-height: 42px;
+	text-shadow: none;
+	color: #000000;
+	margin-top: 3px;
+
+}
+
+.subContainer:nth-child(5) button {
+	/* Rectangle 55 */
+
+	width: 182px;
+	height: 71px;
+
+	margin-top: 51px;
+	background: #8CA88E;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	border-radius: 9px;
+	/* Explore */
+
+
+	font-style: normal;
+	font-weight: 700;
+	font-size: 28px;
+	line-height: 38px;
+
+	border: none;
+	color: #FFFFFF;
+
+
+}
+
+
+
+.subContainer:nth-child(6) {
+	display: flex;
+	justify-content: space-between;
+	padding-left:  52px;
+	margin-top: 180px;
+}
+
+
+.subContainer:nth-child(6) .textSec {
+	display: flex;
+	flex-direction: column;
+}
+
+.textSec span:first-child {
+	/* background-color: red;
+	 */
+	 /* Change regulations */
+
+
+
+	font-style: normal;
+	font-weight: 700;
+	font-size: 65px;
+	line-height: 89px;
+	/* identical to box height */
+
+
+	color: #3A5A40;
+
+	text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	
+}
+
+.textSec > .smallText {
+	/* Change the definitions in the customer deposit slip information */
+	margin-top: 28px;
+/* background-color: red; */
+
+
+	font-style: normal;
+	font-weight: 300;
+	font-size: 31px;
+	line-height: 42px;
+	text-shadow: none;
+	color: #000000;
+
+
+
+}
+
+.textSec button {
+	/* Rectangle 55 */
+	width: 182px;
+	height: 71px;
+
+
+	background: #8CA88E;
+	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+	border-radius: 9px;
+		/* Explore */
+
+	font-style: normal;
+	font-weight: 700;
+	font-size: 28px;
+	line-height: 38px;
+
+
+	color: #FFFFFF;
+	border: none;
+	margin-top: 71px;
+
+}

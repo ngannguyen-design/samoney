@@ -1,0 +1,23 @@
+.boxbc
+{
+  
+font-family: 'Open Sans';
+font-style: normal;
+font-weight: 400;
+line-height: 31px;
+display: flex;
+text-align: center;
+letter-spacing: 0.02rem;
+color: #000000;
+  box-sizing: border-box;
+  width: 100%;
+  height: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  background: #F4F4F4;
+  border: 1px solid #BFBFBF;
+  border-radius: 35px;
+  margin-top: 140px;
+  margin-bottom: 100px;
+  text-shadow: none;
+}

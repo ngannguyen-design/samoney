@@ -1,0 +1,50 @@
+
+.container
+{
+    /* display: none; */
+    margin: 200px;
+
+}
+.pic
+{
+    /* undraw_undraw_undraw_undraw_undraw_undraw_undraw_undraw_undraw_search_engines_041x_-2-_cl95_o7o8_pigd_-1-_wbm3_t5p8_-1-_mt5l_-2-_dhxr_-2-_nmxe 1 */
+
+display: block;
+margin-left: auto;
+margin-right: auto;
+width: 50%;
+width: 935px;
+height: 571px;
+/* left: calc(50% - 1049px/2 + 0.5px); */
+top: 25px;
+position: relative;
+
+
+}
+
+.text
+{
+
+
+position: relative; 
+width: 798px;
+height: 109px;
+left: calc(50% - 798px/2);
+top: 45px;
+
+font-family: 'Open Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 80px;
+line-height: 109px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #3B4E51;
+
+outline-width: 0 ;
+
+
+}

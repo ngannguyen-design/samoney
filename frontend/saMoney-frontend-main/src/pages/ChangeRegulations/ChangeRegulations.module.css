@@ -1,0 +1,133 @@
+.container {
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  z-index: 10;
+  position: relative; 
+}
+
+.modalOverlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index:9999; /* Đặt z-index cao hơn container */
+}
+.rectangle457 {
+  width: 660px;
+  height: 564px;
+  margin: 90px 600px 0 0;
+  display: inline-block;
+  vertical-align: top;
+  filter: linear-gradient(90.54deg, rgba(255, 255, 255, 0) 0.49%, #FFFFFF 99.56%);
+  z-index: 15;
+}
+
+.changeRegulations {
+  position: absolute; 
+  top: 70px; 
+  right: 60px; 
+  width: 629px;
+  height: 89px;
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 65px;
+  line-height: 89px;
+  text-align: center;
+  color: #3A5A40;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  z-index: 25; 
+}
+
+.changeAmountcontainer,
+.periodscontainer,
+.mindepositcontainer {
+  position: absolute; 
+  height: 90px;
+  right: 60px;
+  z-index: 9999; 
+}
+
+.changeAmountcontainer {
+  top: 300px; 
+  width: 608px;
+}
+
+.periodscontainer {
+  top: 450px; 
+  width: 608px;
+}
+
+.mindepositcontainer {
+  top: 600px; 
+  width: 624px;
+}
+
+.changeAmount,
+.periodstext,
+.mindeposittext {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 37px;
+  line-height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.1em;
+  color: #000000;
+  text-decoration: none;
+  border: none;
+  background-color: transparent;
+}
+
+.changeAmount:hover,
+.periodstext:hover,
+.mindeposittext:hover {
+  text-decoration: underline;
+}
+
+.vector1,
+.vector2,
+.vector3 {
+  width: 43px;
+  height: 25px;
+  right: 10px;
+  background-color: transparent;
+  color: #000000;
+  z-index: 25; 
+}
+
+.vector1 {
+  position: absolute;
+  top: 320px; 
+}
+
+.vector2 {
+  position: absolute;
+  top: 470px; 
+}
+
+.vector3 {
+  position: absolute;
+  top: 635px; 
+}
+
+.vector4 {
+  position: absolute;
+  width: 43px;
+  height: 25px;
+  left: 43px;
+  top: 143px;
+  background-color: transparent;
+  color: #000000;
+}

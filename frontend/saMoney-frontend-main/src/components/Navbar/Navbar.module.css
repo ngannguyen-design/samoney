@@ -1,0 +1,59 @@
+
+.container {
+	background-color: #fff;
+	display: flex;
+	flex-direction: row;
+	box-sizing: border-box;
+	align-items: center;
+	padding: 10px 65px;
+	border-bottom: 1px black solid;
+	box-shadow: 0 4px rgb(218, 218, 218);
+}
+
+.saMoney {
+	flex: 1
+}
+
+.saMoneyTitle {
+	display: inline-block;
+	font-size: 2.2em;
+	font-weight: 700;
+	transform: translateX(-10%);
+	color: black;
+	font-style: normal;
+	
+}
+
+.moneyTitle {
+	color: #3c4e51;
+}
+
+.nav {
+	margin: 0 20px;
+	font-weight: 400;
+}
+
+.subNav {
+	color: #3b4e52;
+}
+
+.navBtn {
+	width: 140px;
+	height: 40px;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 10px;
+}
+
+.getStartedBtn {
+	color: #fff;
+	background-color: #5a786e;
+	margin-right: 12px
+}
+
+.signInBtn {
+	margin-left: 12px;
+	margin-right: 0;
+	color: #3b4e52;
+	border: 1px solid black;
+}

@@ -1,0 +1,50 @@
+
+.container
+{
+    /* display: none; */
+    margin: 200px;
+
+}
+.pic
+{
+
+display: block;
+margin-left: auto;
+margin-right: auto;
+width: 50%;
+width: 935px;
+height: 571px;
+/* left: calc(50% - 1349px/2 + 0.5px);  */
+top: 25px;
+position: relative;
+
+
+}
+
+.text
+{
+
+position: relative; 
+/* Savings list */
+
+position: absolute;
+width: 445px;
+height: 109px;
+left: calc(50% - 445px/2 + 0.5px);
+top: 732px;
+
+font-family: 'Open Sans';
+font-style: normal;
+font-weight: 700;
+font-size: 80px;
+line-height: 109px;
+/* identical to box height */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #3B4E51;
+outline-width: 0 ;
+
+
+}

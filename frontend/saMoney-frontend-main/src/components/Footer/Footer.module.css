@@ -1,0 +1,182 @@
+.footer {
+	margin: auto 80px;
+	height: fit-content;
+	/* height: 300px; */
+	display: flex;
+	flex-direction: column;
+	margin-top: 200px;
+}
+
+.footer > span {
+	/* margin-bottom: 100px; */
+	margin-top: 30px;
+	/* background-color: red; */
+}
+
+
+.container {
+	padding-top: 35px;
+	padding-bottom: 35px;
+	padding-left: 44px;
+	display: flex;
+	border: 1px solid black;
+	justify-content: space-between;
+}
+
+.subContainer:first-child {
+	display: flex;
+	flex-direction: column;
+}
+
+.subContainer:first-child img {
+	width: 135px;
+	height: 52px;
+	transform: translateX(-54px);
+}
+
+.subContainer:first-child .topLabel {
+	/* Join our newsletter to stay up to date on features and releases. */	
+	/* background-color: red; */
+
+	margin-top: 9px;
+	font-style: normal;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 23px;
+
+	color: #000000;
+
+
+}
+
+.subContainer:first-child .bottomLabel {
+	/* By subscribing you agree to with our Privacy Policy and provide consent to receive updates from our company. */
+
+
+
+	font-style: normal;
+	font-weight: 300;
+	font-size: 13px;
+	line-height: 18px;
+
+
+	color: #000000;
+
+	margin-top: 15px;
+
+
+}
+
+.subContainer:first-child form {
+	display: flex;
+	/* justify-content: space-between; */
+	margin-top: 15px;
+}
+
+.subContainer:first-child form > input {
+	/* Rectangle 38 */
+	width: 351px;
+	height: 44px;
+
+	border: 0.5px solid #000000;
+	border-radius: 9px;
+	font-family: 'Nunito sans', 'sans-serif';
+
+	/* Enter your email */
+
+	padding-left: 5px;
+
+	font-style: normal;
+	font-weight: 300;
+	font-size: 16px;
+	line-height: 22px;
+	/* identical to box height */
+
+	letter-spacing: 0.04em;
+
+	color: #000000;
+
+
+
+}
+
+
+.subContainer:first-child form button {
+	/* Rectangle 39 */
+
+	width: 114px;
+	height: 44px;
+
+
+	border: 0.5px solid #000000;
+	border-radius: 9px;
+	/* Subscribe */
+
+
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 22px;
+	/* identical to box height */
+
+	background-color: #fff;
+	margin-left: 33px;
+
+	color: #000000;
+
+
+
+}
+
+.subContainer:last-child {
+	display: flex;
+}
+
+.subSection {
+	display: flex;
+	flex-direction: column	;
+	margin: 0 35px;;
+}
+
+.subSection h6 {
+	/* background-color: red; */
+	/* EXPLORE */
+
+
+	margin-bottom: 6px;	
+	font-style: normal;
+	font-weight: 600;
+	font-size: 20px;
+	line-height: 27px;
+
+	color: #000000;
+
+
+}
+
+
+.subSection span {
+	/* Key Features */
+
+
+	font-family: 'Open Sans';
+	font-style: normal;
+	font-weight: 300;
+	font-size: 12px;
+	line-height: 16px;
+
+	color: #000000;
+/* background-color: red; */
+	margin: 6px 0;
+
+
+}
+
+.iconGroup {
+	display: flex;
+	align-items: center;
+}
+
+.icon {
+	margin-right: 5px;
+}

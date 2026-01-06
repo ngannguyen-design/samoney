@@ -1,0 +1,153 @@
+.container {
+    position: absolute;
+    width: 758px;
+    height: 570px;
+    background: #FFFFFF;
+    z-index: 9999;
+    border: 1px solid #000000;
+    border-radius: 30px;
+}
+
+.vector,
+.back,
+.createNewPeriod,
+.periodName,
+.interestRateType,
+.rectangle62,
+.rectangle63,
+.rectangle48,
+.saveBox {
+    position: absolute;
+}
+
+.vector {
+    width: 43px;
+    height: 25px;
+    left: 46px;
+    top: 78px;
+    border: none;
+    background-color: transparent;
+    color: #000000;
+    z-index: 9999;
+}
+
+.back {
+    width: 83px;
+    height: 45px;
+    left: 76px;
+    top: 68px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 33px;
+    line-height: 45px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.1em;
+    color: #000000;
+}
+
+.createNewPeriod {
+    width: 659px;
+    height: 60px;
+    left: 108px;
+    top: 138px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 60px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: #5B786F;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.periodName {
+    width: 324px;
+    height: 35px;
+    left: 146px;
+    top: 257px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 35px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.18em;
+    color: #000000;
+}
+
+.interestRateType {
+    width: 400px;
+    height: 35px;
+    left: 50px;
+    top: 348px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 35px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    letter-spacing: 0.18em;
+    color: #000000;
+}
+
+.rectangle62,
+.rectangle63 {
+    width: 288px;
+    height: 73px;
+    border: 1px solid #7D7D7D;
+    border-radius: 12.5px;
+}
+
+.rectangle62 {
+    left: calc(50% - 288px/2 + 172px);
+    top: 237px;
+}
+
+.rectangle63 {
+    left: calc(50% - 288px/2 + 172px);
+    top: 334px; 
+}
+
+.rectangle48 {
+    width: 147px;
+    height: 57px;
+    left: 548px;
+    top: 552px;
+    background: #8CA88E;
+    border-radius: 9px;
+}
+
+.saveBox {
+    width: 147px;
+    height: 57px;
+    left: 451px;
+    bottom: 10px;
+    background: #8CA88E;
+    border-radius: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Open Sans';
+    font-weight: 600;
+    font-size: 24px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.saveBox:hover {
+    background-color: #6b856d;
+}
+
+.customTextField {
+    border: none;
+    outline: none;
+}
